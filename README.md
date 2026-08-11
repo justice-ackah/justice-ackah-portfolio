@@ -7,7 +7,7 @@ MSc Information Systems | Lund University. Fluent in English and French.
 
 ## Skills
 - **Networking:** Cisco CCNA-level (routing, switching, VLANs, ACLs, VPNs)
-- **Security:** SOC analysis, SIEM (Elastic), ICS/OT (CISA ICS-300)
+- **Security:** SOC operations · SIEM (Elastic), Incident response, Threat intelligence, MITRE ATT&CK, Cyber attack/defense (Cyber Range), ICS/OT (CISA ICS-300)
 - **Tools:** Python, SQL, Qlik BI, Linux, Windows, Active Directory
 
 ## Projects
