@@ -12,13 +12,11 @@ MSc Information Systems | Lund University. Fluent in English and French.
 
 ## Projects
 
+| Linux Systems Labs | Ubuntu sysadmin labs: permissions, users/groups, process & service management, scripting | [Repo](https://github.com/justice-ackah/linux-systems-labs) |
+
 ### Static Internetwork Design — Cisco Packet Tracer
 Designed a static internetwork with VLANs, inter-VLAN routing, NAT, ACLs, and DHCP.
 📹 [Watch Lab](https://rumble.com/v5dbj8k-cisco-networking-project-static-internetwork-design-and-configuration.html)
-
-### Linux File System Management — Hands-on Lab
-Practiced permissions, user/group management, disk partitioning, and mounting.
-📹 [Watch Lab](https://rumble.com/v5cezkd-ubuntu-linux-file-permissions-management.html)
 
 ## Certifications
 - **Cisco Networking Academy — CCNA-level Curriculum (4-course series completed)** — routing, switching, network security, automation
