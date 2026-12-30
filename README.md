@@ -38,11 +38,21 @@ Designed and configured a four-network static internetwork in Cisco Packet Trace
 Hands-on Ubuntu Linux administration labs covering file permissions, users and groups, process and service management, and shell scripting.
 🎥 [Watch Demo](https://rumble.com/v7kst1s-linux-file-permissions-management-and-access-control-cli-and-gui.html) · 💻 [GitHub Repo](https://github.com/justice-ackah/linux-systems-labs)
 
-## Certifications
+## Certifications & Training
 
-- **Cisco Networking Academy — CCNA-level Curriculum (4-course series completed)** — routing, switching, network security, automation
-- **ICS-300 Advanced Cybersecurity for Industrial Control Systems (CISA)**
-- **Microsoft SC-200 Security Operations Analyst** — In Progress
+### Cisco Networking Academy — CCNA-level Curriculum (4-course series completed)
+
+| Course | Certificate |
+|---|---|
+| Introduction to Networks | [PDF](certifications/cisco-introduction-to-networks.pdf) |
+| Routing and Switching Essentials | [PDF](certifications/cisco-routing-and-switching-essentials.pdf) |
+| Scaling Networks | [PDF](certifications/cisco-scaling-networks.pdf) |
+| Connecting Networks | [PDF](certifications/cisco-connecting-networks.pdf) |
+
+### Other
+
+- [ICS-300 Advanced Cybersecurity for Industrial Control Systems](certifications/cisa-ics-300.pdf) — CISA
+- Microsoft SC-200 Security Operations Analyst — In Progress
 
 ## Contact
 
