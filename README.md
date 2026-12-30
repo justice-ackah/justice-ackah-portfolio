@@ -22,25 +22,25 @@ I use this GitHub portfolio to document and demonstrate hands-on projects in Lin
 
 ## Projects
 
-### Elastic Security Operations Centre Lab — Elastic SIEM/SOC
+### Elastic Security Operations Centre Lab - Elastic SIEM/SOC
 Hands-on SOC lab built with Elasticsearch and Kibana in a virtualized Ubuntu/Docker environment, covering index and data-stream management, KQL querying, event investigation in Discover, dashboards, alert triage, and incident documentation.
 💻 [GitHub Repo](https://github.com/justice-ackah/elastic-security-operations-centre-lab)
 
-### Cyber Attack & Defense Labs — Purple Team
+### Cyber Attack & Defense Labs - Purple Team
 Attack and defense labs using Kali Linux, Security Onion OS, and Elastic SIEM: MITRE ATT&CK techniques, adversary emulation, privilege escalation, network attacks, and ICS/OT security, with detection engineering and telemetry analysis in isolated lab environments.
 💻 [GitHub Repo](https://github.com/justice-ackah/cyber-attack-defense-labs)
 
-### Static Internetwork Design and Configuration — Cisco Packet Tracer
+### Static Internetwork Design and Configuration - Cisco Packet Tracer
 Designed and configured a four-network static internetwork in Cisco Packet Tracer using serial WAN links, IPv4 subnetting, static and default routes, and CLI verification.
 📹 [Watch Lab](https://rumble.com/v5dbj8k-cisco-networking-project-static-internetwork-design-and-configuration.html) · 💻 [GitHub Repo](https://github.com/justice-ackah/networking-labs)
 
-### Linux Systems Labs — Ubuntu Administration (CLI + GUI)
+### Linux Systems Labs - Ubuntu Administration (CLI + GUI)
 Hands-on Ubuntu Linux administration labs covering file permissions, users and groups, process and service management, and shell scripting.
 🎥 [Watch Demo](https://rumble.com/v7kst1s-linux-file-permissions-management-and-access-control-cli-and-gui.html) · 💻 [GitHub Repo](https://github.com/justice-ackah/linux-systems-labs)
 
 ## Certifications & Training
 
-### Cisco Networking Academy — CCNA-level Curriculum (4-course series completed)
+### Cisco Networking Academy - CCNA-level Curriculum (4-course series completed)
 
 | Course | Certificate |
 |---|---|
