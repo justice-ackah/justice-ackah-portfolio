@@ -2,8 +2,15 @@
 Personal portfolio showcasing my IT, cybersecurity, and networking projects
 
 ## About Me
-IT and cybersecurity professional with a strong foundation in networking, security, and operations. 
-MSc Information Systems | Lund University. Fluent in English and French.
+Bilingual (English/French) IT & OT Security Professional with an MSc in Information Systems from Lund University and a multidisciplinary background spanning cybersecurity operations, IT support, networking, Linux administration, and industrial operations.
+
+My experience includes a SOC analyst internship covering monitoring and incident triage, SIEM analysis, threat investigation, vulnerability management, identity and access management, technical troubleshooting, and user support. I also bring over 10 years of experience across manufacturing, logistics, and high-volume operations, providing practical insight into industrial environments, operational reliability, safety, and process improvement.
+
+My focus areas include Linux system administration, network infrastructure, security monitoring, automation, and IT/OT convergence. I have completed CISA ICS-300 Industrial Control Systems Cybersecurity training and am currently pursuing ISA/IEC 62443 studies and Microsoft SC-200.
+
+I use this GitHub portfolio to document and demonstrate hands-on projects in Linux, networking, and Elastic SIEM/SOC operations, while continuing to develop my technical capabilities in infrastructure and industrial cybersecurity.
+
+**Languages:** English and French (fluent).
 
 ## Skills
 - **Networking:** Cisco CCNA-level (routing, switching, VLANs, ACLs, VPNs)
