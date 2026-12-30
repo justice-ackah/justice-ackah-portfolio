@@ -4,7 +4,7 @@ Bilingual (English/French) IT & OT Security portfolio: Linux administration, Cis
 
 ## About Me
 
-Bilingual (English/French) IT & OT Security Professional with an MSc in Information Systems from Lund University and a multidisciplinary background spanning cybersecurity operations, IT support, networking, Linux administration, and industrial operations.
+Bilingual (English/French) IT & OT Security Professional with a Master's degree in Information Systems from Lund University and a multidisciplinary background spanning cybersecurity operations, IT support, networking, Linux administration, and industrial operations.
 
 My experience includes a SOC analyst internship covering monitoring and incident triage, SIEM analysis, threat investigation, vulnerability management, identity and access management, technical troubleshooting, and user support. I also bring over 10 years of experience across manufacturing, logistics, and high-volume operations, providing practical insight into industrial environments, operational reliability, safety, and process improvement.
 
