@@ -12,7 +12,8 @@ MSc Information Systems | Lund University. Fluent in English and French.
 
 ## Projects
 
-| Linux Systems Labs | Ubuntu sysadmin labs: permissions, users/groups, process & service management, scripting | [Repo](https://github.com/justice-ackah/linux-systems-labs) |
+### Linux Systems Labs — Ubuntu Administration (CLI + GUI)
+Hands-on Ubuntu Linux administration labs covering file permissions, users/groups, process & service management, and shell scripting. 🎥 [Watch Demo](https://rumble.com/v7kst1s-linux-file-permissions-management-and-access-control-cli-and-gui.html) · 💻 [GitHub Repo](https://github.com/justice-ackah/linux-systems-labs)
 
 ### Static Internetwork Design — Cisco Packet Tracer
 Designed a static internetwork with VLANs, inter-VLAN routing, NAT, ACLs, and DHCP.
